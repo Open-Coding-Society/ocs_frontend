@@ -71,5 +71,6 @@ systems/ui-builder
 systems/lesson-feedback:dev
 systems/help-desk:dev
 systems/test-project
+systems/vr-training
 
 # === FLAT STRUCTURE (legacy/uncategorized) ===
